@@ -1,6 +1,7 @@
 
-
-
+#insert Dtube video tutorial
+join telegram channel or something  
+  
 Welcome to another OpenCV with Python tutorial. In this tutorial, we'll be covering image gradients and edge detection. Image gradients can be used to measure directional intensity, and edge detection does exactly what it sounds like: it finds edges! Bet you didn't see that one coming.  
   
 First, let's show some gradient examples:  
@@ -83,4 +84,16 @@ That's pretty darn good! It's not all perfect, however. Notice shadows are causi
   
 In the next OpenCV tutorial, we're going to be talking about how we can search for and find identical templates of images in other images.  
   
-The next tutorial: <button class="btn" style="background-color:#FFD166; color:#000000">Template Matching OpenCV Python Tutorial</button>
+The next tutorial: <button class="btn" style="background-color:#FFD166; color:#000000">Template Matching OpenCV Python Tutorial</button>  
+  
+## footer
+Contact: charlespfinney@yahoo.com
+_links_   
+Support this Website!  
+sudo apt-get upgrade become a member  
+Hire me  
+Facebook = minds.com  
+Twitter  @charlesfinney  
+Dtube  
+
+steemit etc   
