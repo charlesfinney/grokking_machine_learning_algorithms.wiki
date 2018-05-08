@@ -75,3 +75,12 @@ While we can use these gradients to convert to pure edges, we can also use Canny
     cv2.destroyAllWindows()  
     cap.release()  
   
+Resulting in:  
+  
+# insert screencapture  
+  
+That's pretty darn good! It's not all perfect, however. Notice shadows are causing edges to be detected. One of the most obvious would be from the shadow that the blue dog bed is giving off.  
+  
+In the next OpenCV tutorial, we're going to be talking about how we can search for and find identical templates of images in other images.  
+  
+The next tutorial: <button class="btn" style="background-color:#FFD166; color:#000000">Template Matching OpenCV Python Tutorial</button>
